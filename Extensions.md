@@ -863,15 +863,6 @@ pip install --user --upgrade mdx_outline
 
 * https://github.com/aleray/mdx_outline
 
-### Options {: #outline-options }
-
-```yaml
-  outline:
-    wrapper_tag    : 'section'            # Tag name to use
-    wrapper_cls    : 'section%(LEVEL)d'   # Default CSS class applied to sections
-    move_attrib    : true                 # Move header attributes to the wrapper
-```
-
 ### Example {: #outline-example }
 
 #### Input Markdown {: #outline-example-md }
@@ -1228,53 +1219,6 @@ I love !!text-alert|spam!!
 
 
 
-## picture {: #picture }
-
-The `picture` implements the HTML `<picture>` element, which a container used to specify multiple `<source>`s for a specific `<img>`. 
-
-### Installation
-
-```bash
-pip install --user --upgrade pip install mdx_picture
-```
-
-### Docs
-
-* https://github.com/speechkey/mdx_picture
-
-### Example
-
----
-
-[picture]
-    [720px]: pear-mobile.jpeg
-    [1280px]: pear-tablet.jpeg
-    ![This picture loads on non-supporting browsers.](image.jpg "The image title")
-[/picture]
-
----
-
-#### Input Markdown
-
-````markdown
-[picture]
-    [720px]: pear-mobile.jpeg
-    [1280px]: pear-tablet.jpeg
-    ![This picture loads on non-supporting browsers.](image.jpg "The image title")
-[/picture]
-````
-
-#### Output HTML
-
-````html
-<picture>
-    <source srcset="pear-tablet.jpeg" media="(max-width: 1280px)">
-    <source srcset="pear-mobile.jpeg" media="(max-width: 720px)">
-    <img alt="This picture loads on non-supporting browsers." src="image.jpg" title="The image title" />
-</picture>
-````
-
-
 ## figcap {: #figcap }
 
 The `figcap` replaces relative image URLs with absolute ones. 
@@ -1316,85 +1260,6 @@ pip install --user --upgrade git+https://github.com/mkszk/mdx_figcap.git
 ````
 
 
-
-## attr_cols {: #attr_cols }
-
-The `attr_cols` replaces relative image URLs with absolute ones. 
-
-### Installation
-
-```bash
-pip install --user --upgrade mdx_attr_cols
-```
-
-### Docs
-
-* https://github.com/CTPUG/mdx_attr_cols
-
-### Options
-
-```yaml
-  attr_cols: 
-    columns        : 12                   # Number of columns in a row. Default is 12.
-    tags:                                 # List of HTML tags to look for attributes on
-      - 'section' 
-    attr           : 'cols'               # Name of column width attribute.
-```
-
-### Example
-
----
-
-Header 1 {: cols=6 }
-====================
-
-Some paragraphs go here.
-
-Header 2 {: cols=2 }
-====================
-
-More paragraphs go here.
-
-Header 3 {: cols=4 }
-====================
-
-Final column.
-
-Header 4
-========
-
-This is not in a row or column.
-
----
-
-#### Input Markdown
-
-````markdown
-Header 1 {: cols=6 }
-====================
-
-Some paragraphs go here.
-
-Header 2 {: cols=2 }
-====================
-
-More paragraphs go here.
-
-Header 3 {: cols=4 }
-====================
-
-Final column.
-
-Header 4
-========
-
-This is not in a row or column.
-````
-
-#### Output HTML
-
-````html
-````
 
 
 ## fontawesome-markdown {: #fontawesome-markdown }
