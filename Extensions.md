@@ -1038,6 +1038,10 @@ pip install --user --upgrade git+https://github.com/mkszk/mdx_figcap.git
 #### Output HTML
 
 ````html
+<figure><img alt="This is an alt text" src="../test.jpg" 
+  title="This is a **caption** with Markdown">
+    <figcaption>This is a <strong>caption</strong> with Markdown</figcaption>
+</figure>
 ````
 
 
@@ -1080,9 +1084,9 @@ We ♥ :fa-coffee:
 
 
 
-## steroids.wikilink {: #steroids.wikilink }
+## steroids.wikilink
 
-The `steroids.wikilink` extension parses wikilinks in the style of the  [Gollum](https://github.com/gollum/gollum) wiki and the [Github Wiki system](https://help.github.com/articles/about-github-wikis/). It will convert links such as `[[Page name]]` to `[Page name](Page-name.md)` (it expects the linked files to be in the same folder).
+The `steroids.wikilink` extension parses wikilinks in the style of the  [Gollum](https://github.com/gollum/gollum) wiki and the [Github Wiki system](https://help.github.com/articles/about-github-wikis/). It will convert links such as `[[Page name]]` to `[Page name](/Page-name/)`. You can specify the start, end and separator strings.
 
 ### Installation
 
@@ -1094,24 +1098,35 @@ pip install --user --upgrade git+https://github.com/twardoch/markdown-steroids.g
 
 * https://github.com/twardoch/markdown-steroids
 
+### Options
+
+```yaml
+  steroids.wikilink:
+    base_url       : '/'                  # String to append to beginning or URL.
+    end_url        : '/'                  # String to append to end of URL.
+    html_class     : 'wikilink'           # CSS hook. Leave blank for none.
+    space_sep      : '-'                  # String that replaces the space, "-" by default.
+    build_url      : build_url            # Alternative callable formats URL from label.
+```
+
 ### Example
 
 ---
 
-The Sketchboard is a good place for working with scanned images. You will find all the details about working with images in the [[Importing artwork]] and [[Bitmap Images]] sections.
+This is a [[Wiki Link]] of some sorts. 
 
 ---
 
 #### Input Markdown
 
 ````markdown
-The Sketchboard is a good place for working with scanned images. You will find all the details about working with images in the [[Importing artwork]] and [[Bitmap Images]] sections.
+This is a [[Wiki Link]] of some sorts. 
 ````
 
 #### Output HTML
 
 ````html
-<p>The Sketchboard is a good place for working with scanned images. You will find all the details about working with images in the <a class="wikilink" href="../Importing-artwork/">Importing artwork</a> and <a class="wikilink" href="../Bitmap-Images/">Bitmap Images</a> sections.</p>
+<p>This is a <a class="wikilink" href="/Wiki-Link/">Wiki Link</a> of some sorts.</p>
 ````
 
 
@@ -1155,7 +1170,7 @@ pip install --user --upgrade git+https://github.com/twardoch/markdown-steroids.g
 #### Output HTML
 
 ````html
-<kbd>Cmd+K</kbd>
+<kbd class="kbd">Cmd+K</kbd>
 ````
 
 
