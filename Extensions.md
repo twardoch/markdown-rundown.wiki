@@ -778,12 +778,6 @@ pip install --user --upgrade pyembed-markdown
 
 ### Example {: #pyembed.markdown-example }
 
----
-
-[!embed](http://www.youtube.com/watch?v=9bZkp7q19f0)
-
----
-
 #### Input Markdown {: #pyembed.markdown-example-md }
 
 ````markdown
@@ -922,6 +916,8 @@ pip install --user --upgrade mdx_cite
 
 The `collapse` extension defines collapsible areas. 
 
+!!! warning "The `collapse` extension makes problems"
+
 ### Installation {: #collapse-installation }
 
 ```bash
@@ -973,52 +969,115 @@ pip install --user --upgrade mdx_collapse
 ````
 
 
-## steroids.figcaption {: #steroids.figcaption }
 
-The `steroids.figcaption` extension converts images with captions into a figure element.
 
-### Installation {: #steroids.figcaption-installation }
+## custom_span_class {: #custom_span_class }
+
+The `custom_span_class` allows adding span elements with custom class. 
+
+### Installation
 
 ```bash
-pip install --user --upgrade git+https://github.com/twardoch/markdown-steroids.git
+pip install --user --upgrade mdx_customspanclass
 ```
 
-### Docs {: #steroids.figcaption-docs }
+### Docs
 
-* https://github.com/twardoch/markdown-steroids
+* https://github.com/grinich/mdx_custom_span_class
 
-### Example {: #steroids.figcaption }
+### Example
 
 ---
 
-![This is a caption](http://lorempixel.com/350/150/)
-:   Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-    Praesent at consequat magna, faucibus ornare eros. Nam et
-    mattis urna. Cras sodales, massa id gravida
+I love !!text-alert|spam!!
 
 ---
 
 #### Input Markdown
 
 ````markdown
-![This is a caption](http://lorempixel.com/350/150/)
-:   Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-    Praesent at consequat magna, faucibus ornare eros. Nam et
-    mattis urna. Cras sodales, massa id gravida
+I love !!text-alert|spam!!
 ````
 
 #### Output HTML
 
 ````html
-<figure>
-    <img alt="" src="http://lorempixel.com/350/150/" />
-    <figcaption>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-        Praesent at consequat magna, faucibus ornare eros. Nam et
-        mattis urna. Cras sodales, massa id gravida</p>
-    </figcaption>
-</figure>
+<p>I love <span class="text-alert">spam</span></p>
 ````
+
+
+
+## figcap {: #figcap }
+
+The `figcap` extension converts a Markdown image into a HTML `<figure>` element. 
+
+### Installation
+
+```bash
+pip install --user --upgrade git+https://github.com/mkszk/mdx_figcap.git
+```
+
+### Docs
+
+* https://github.com/mkszk/mdx_figcap
+
+### Example
+
+---
+
+![This is an alt text](test.jpg "This is a **caption** with Markdown")
+
+---
+
+#### Input Markdown
+
+````markdown
+![This is an alt text](test.jpg "This is a **caption** with Markdown")
+````
+
+#### Output HTML
+
+````html
+````
+
+
+
+
+## fontawesome-markdown {: #fontawesome-markdown }
+
+The `fontawesome-markdown` looks for things like `:fa-coffee:`` and replaces them with the Font Awesome icon markup. 
+
+### Installation
+
+```bash
+pip install --user --upgrade fontawesome-markdown
+```
+
+### Docs
+
+* http://bmcorser.github.io/fontawesome-markdown/
+* **Code**: https://github.com/bmcorser/fontawesome-markdown
+
+### Example
+
+---
+
+We ♥ :fa-coffee:
+
+---
+
+#### Input Markdown
+
+````markdown
+We ♥ :fa-coffee:
+````
+
+#### Output HTML
+
+````html
+<p>We ♥ <i class="fa fa-coffee"></i></p>
+````
+
 
 
 ## steroids.wikilink {: #steroids.wikilink }
@@ -1181,121 +1240,6 @@ pip install --user --upgrade git+https://github.com/twardoch/markdown-steroids.g
 ````html
 ````
 
-
-
-## custom_span_class {: #custom_span_class }
-
-The `custom_span_class` allows adding span elements with custom class. 
-
-### Installation
-
-```bash
-pip install --user --upgrade mdx_customspanclass
-```
-
-### Docs
-
-* https://github.com/grinich/mdx_custom_span_class
-
-### Example
-
----
-
-I love !!text-alert|spam!!
-
----
-
-#### Input Markdown
-
-````markdown
-I love !!text-alert|spam!!
-````
-
-#### Output HTML
-
-````html
-<p>I love <span class="text-alert">spam</span></p>
-````
-
-
-
-## figcap {: #figcap }
-
-The `figcap` replaces relative image URLs with absolute ones. 
-
-### Installation
-
-```bash
-pip install --user --upgrade git+https://github.com/mkszk/mdx_figcap.git
-```
-
-### Docs
-
-* https://github.com/mkszk/mdx_figcap
-
-### Example
-
----
-
-![This is a caption](http://lorempixel.com/350/150/)
-:   Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-    Praesent at consequat magna, faucibus ornare eros. Nam et
-    mattis urna. Cras sodales, massa id gravida
-
-
----
-
-#### Input Markdown
-
-````markdown
-![This is a caption](http://lorempixel.com/350/150/)
-:   Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-    Praesent at consequat magna, faucibus ornare eros. Nam et
-    mattis urna. Cras sodales, massa id gravida
-````
-
-#### Output HTML
-
-````html
-````
-
-
-
-
-## fontawesome-markdown {: #fontawesome-markdown }
-
-The `fontawesome-markdown` looks for things like `:fa-coffee:`` and replaces them with the Font Awesome icon markup. 
-
-### Installation
-
-```bash
-pip install --user --upgrade fontawesome-markdown
-```
-
-### Docs
-
-* http://bmcorser.github.io/fontawesome-markdown/
-* **Code**: https://github.com/bmcorser/fontawesome-markdown
-
-### Example
-
----
-
-We ♥ :fa-coffee:
-
----
-
-#### Input Markdown
-
-````markdown
-We ♥ :fa-coffee:
-````
-
-#### Output HTML
-
-````html
-<p>We ♥ <i class="fa fa-coffee"></i></p>
-````
 
 
 
