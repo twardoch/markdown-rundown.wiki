@@ -3,10 +3,9 @@
 
 [TOC]
 
-
 ## Installation {: #extensions-install }
 
-This is a collected list of packages to install: 
+This is a collected list of packages to install:
 
 ```bash
 pip install --user --upgrade PyYAML
@@ -278,7 +277,7 @@ The `codehilite` extension adds code/syntax highlighting to standard Python-Mark
     linenums       : null
     guess_lang     : true
     use_pygments   : true
-    pygments_style : 'default'  
+    pygments_style : 'default'
 ```
 
 
@@ -346,11 +345,11 @@ The `footnotes` extension adds syntax for defining footnotes in Markdown documen
 
 ```yaml
   footnotes:
-    PLACE_MARKER   : '///Footnotes Go Here///' 
-    # if the place marker text is not found in the document, 
-    # the footnote definitions are placed at the end of the resulting HTML document
+    PLACE_MARKER   : '///Footnotes Go Here///'
+    # // if the place marker text is not found in the document,
+    # // the footnote definitions are placed at the end of the resulting HTML document
     UNIQUE_IDS     : false
-    BACKLINK_TEXT  : '&#8617;'  
+    BACKLINK_TEXT  : '&#8617;'
 ```
 
 ### Example {: #footnotes-example }
@@ -478,20 +477,20 @@ The `smarty` extension converts ASCII dashes, quotes and ellipses to their HTML 
 
 ```yaml
   smarty:
-    smart_dashes           : true  # convert dashes
-    smart_quotes           : true  # convert straight quotes
-    smart_angled_quotes    : false # whether to convert angled quotes
-    smart_ellipses         : true  # whether to convert ellipses
-    substitutions:                 # overwrite default substitutions
-        left-single-quote  : '‘'   # '
-        right-single-quote : '’'   # '
-        left-double-quote  : '“'   # "
-        right-double-quote : '”'   # "
-        left-angle-quote   : '«'   # <<
-        right-angle-quote  : '»'   # >>
-        ellipsis           : '…'   # ...
-        ndash              : '–'   # --
-        mdash              : '—'   # ---
+    smart_dashes           : true  # // convert dashes
+    smart_quotes           : true  # // convert straight quotes
+    smart_angled_quotes    : false # // whether to convert angled quotes
+    smart_ellipses         : true  # // whether to convert ellipses
+    substitutions:                 # // overwrite default substitutions
+        left-single-quote  : '‘'   # // '
+        right-single-quote : '’'   # // '
+        left-double-quote  : '“'   # // "
+        right-double-quote : '”'   # // "
+        left-angle-quote   : '«'   # // <<
+        right-angle-quote  : '»'   # // >>
+        ellipsis           : '…'   # // ...
+        ndash              : '–'   # // --
+        mdash              : '—'   # // ---
 ```
 
 ### Example {: #smarty-example }
@@ -588,21 +587,21 @@ pip install --user --upgrade pymdown-extensions
 
 ```yaml
   pymdownx.betterem:
-    smart_enable   : 'all'                # 'all' | 'asterisk' | 'underscore' | 'none'
+    smart_enable   : 'all'                # // 'all' | 'asterisk' | 'underscore' | 'none'
 ```
 
 ### Example {: #pymdownx.betterem-example }
 
 ---
 
-Usage is the __same__ as usual. Just keep in mind the _differences_. 
+Usage is the __same__ as usual. Just keep in mind the _differences_.
 
 ---
 
 #### Input Markdown {: #pymdownx.betterem-example-md }
 
 ````markdown
-Usage is the __same__ as usual. Just keep in mind the _differences_. 
+Usage is the __same__ as usual. Just keep in mind the _differences_.
 ````
 
 #### Output HTML {: #pymdownx.betterem-example-html }
@@ -672,21 +671,21 @@ pip install --user --upgrade pymdown-extensions
 
 ```yaml
   pymdownx.mark:
-    smart_mark     : true                 # Allows for ==mark==me== 
+    smart_mark     : true                 # // Allows for ==mark==me==
 ```
 
 ### Example {: #pymdownx.mark-example }
 
 ---
 
-Choose ==File > Open...== and pick the file. 
+Choose ==File > Open...== and pick the file.
 
 ---
 
 #### Input Markdown {: #pymdownx.mark-example-md }
 
 ````markdown
-Choose ==File > Open...== and pick the file. 
+Choose ==File > Open...== and pick the file.
 ````
 
 #### Output HTML {: #pymdownx.mark-example-html }
@@ -762,7 +761,7 @@ class MyClass(object):
 
 ## pyembed.markdown {: #pyembed.markdown }
 
-The `pyembed.markdown` extension allows you to embed content in your Markdown websites and documents from a wide range of producers using OEmbed. 
+The `pyembed.markdown` extension allows you to embed content in your Markdown websites and documents from a wide range of producers using OEmbed.
 
 ### Installation {: #pyembed.markdown-installation }
 
@@ -793,7 +792,7 @@ pip install --user --upgrade pyembed-markdown
 
 ## markdown_include.include {: #markdown_include.include }
 
-The `markdown_include.include` extension replaces the `{!Home.md!}` statement with the contents of `Home.md`. It works recursively, prior to any other Markdown processing. 
+The `markdown_include.include` extension replaces the `{!Home.md!}` statement with the contents of `Home.md`. It works recursively, prior to any other Markdown processing.
 
 ### Installation {: #markdown_include.include-installation }
 
@@ -845,7 +844,7 @@ pip install --user --upgrade mdx_sections
 
 ## outline {: #outline }
 
-The `outline` extension uses the `h1`-`h6` headings to create HTML `section` elements with the `sectionN` class, where `N` is the header level being wrapped. Also, the header attributes get moved to the wrapper.  
+The `outline` extension uses the `h1`-`h6` headings to create HTML `section` elements with the `sectionN` class, where `N` is the header level being wrapped. Also, the header attributes get moved to the wrapper.
 
 ### Installation {: #outline-installation }
 
@@ -864,7 +863,7 @@ pip install --user --upgrade mdx_outline
 ````markdown
 # Introduction {: foo=bar }
 
-This is a paragraph. 
+This is a paragraph.
 ````
 
 #### Output HTML {: #outline-example-html }
@@ -879,7 +878,7 @@ This is a paragraph.
 
 ## cite {: #cite }
 
-The `cite` extension wraps the inline content surrounded by three double quotes into `cite` tags. 
+The `cite` extension wraps the inline content surrounded by three double quotes into `cite` tags.
 
 ### Installation {: #cite-installation }
 
@@ -912,9 +911,9 @@ pip install --user --upgrade mdx_cite
 ````
 
 
-## collapse {: #collapse } 
+## collapse {: #collapse }
 
-The `collapse` extension defines collapsible areas. 
+The `collapse` extension defines collapsible areas.
 
 !!! warning "The `collapse` extension makes problems"
 
@@ -973,7 +972,7 @@ pip install --user --upgrade mdx_collapse
 
 ## custom_span_class {: #custom_span_class }
 
-The `custom_span_class` allows adding span elements with custom class. 
+The `custom_span_class` allows adding span elements with custom class.
 
 ### Installation
 
@@ -1009,7 +1008,7 @@ I love !!text-alert|spam!!
 
 ## figcap {: #figcap }
 
-The `figcap` extension converts a Markdown image into a HTML `<figure>` element. 
+The `figcap` extension converts a Markdown image into a HTML `<figure>` element.
 
 ### Installation
 
@@ -1038,7 +1037,7 @@ pip install --user --upgrade git+https://github.com/mkszk/mdx_figcap.git
 #### Output HTML
 
 ````html
-<figure><img alt="This is an alt text" src="../test.jpg" 
+<figure><img alt="This is an alt text" src="../test.jpg"
   title="This is a **caption** with Markdown">
     <figcaption>This is a <strong>caption</strong> with Markdown</figcaption>
 </figure>
@@ -1049,7 +1048,7 @@ pip install --user --upgrade git+https://github.com/mkszk/mdx_figcap.git
 
 ## fontawesome-markdown {: #fontawesome-markdown }
 
-The `fontawesome-markdown` looks for things like `:fa-coffee:`` and replaces them with the Font Awesome icon markup. 
+The `fontawesome-markdown` looks for things like `:fa-coffee:`` and replaces them with the Font Awesome icon markup.
 
 ### Installation
 
@@ -1102,25 +1101,25 @@ pip install --user --upgrade git+https://github.com/twardoch/markdown-steroids.g
 
 ```yaml
   steroids.wikilink:
-    base_url       : '/'                  # String to append to beginning or URL.
-    end_url        : '/'                  # String to append to end of URL.
-    html_class     : 'wikilink'           # CSS hook. Leave blank for none.
-    space_sep      : '-'                  # String that replaces the space, "-" by default.
-    build_url      : build_url            # Alternative callable formats URL from label.
+    base_url       : '/'                  # // String to append to beginning or URL.
+    end_url        : '/'                  # // String to append to end of URL.
+    html_class     : 'wikilink'           # // CSS hook. Leave blank for none.
+    space_sep      : '-'                  # // String that replaces the space, "-" by default.
+    build_url      : build_url            # // Alternative callable formats URL from label.
 ```
 
 ### Example
 
 ---
 
-This is a [[Wiki Link]] of some sorts. 
+This is a [[Wiki Link]] of some sorts.
 
 ---
 
 #### Input Markdown
 
 ````markdown
-This is a [[Wiki Link]] of some sorts. 
+This is a [[Wiki Link]] of some sorts.
 ````
 
 #### Output HTML
@@ -1149,8 +1148,8 @@ pip install --user --upgrade git+https://github.com/twardoch/markdown-steroids.g
 
 ```yaml
   steroids.kbd:
-    repl_mac       : false                # Replace macOS symbols
-    html_class     : 'kbd'                # CSS hook. Leave blank for none
+    repl_mac       : false                # // Replace macOS symbols
+    html_class     : 'kbd'                # // CSS hook. Leave blank for none
 ```
 
 ### Example
@@ -1176,7 +1175,7 @@ pip install --user --upgrade git+https://github.com/twardoch/markdown-steroids.g
 
 ## steroids.replimgsrc {: #steroids.replimgsrc }
 
-The `steroids.replimgsrc` extension finds and replaces portions of an image URL. 
+The `steroids.replimgsrc` extension finds and replaces portions of an image URL.
 
 ### Installation
 
@@ -1191,7 +1190,7 @@ pip install --user --upgrade git+https://github.com/twardoch/markdown-steroids.g
 ### Options
 
 ```yaml
-  steroids.replimgsrc: 
+  steroids.replimgsrc:
     find           : 'https://github.com/repo/blob/master/images/'
     replace        : '../img/'
 ```
@@ -1217,7 +1216,7 @@ pip install --user --upgrade git+https://github.com/twardoch/markdown-steroids.g
 
 ## steroids.absimgsrc {: #steroids.absimgsrc }
 
-The `steroids.absimgsrc` replaces relative image URLs with absolute ones. 
+The `steroids.absimgsrc` replaces relative image URLs with absolute ones.
 
 ### Installation
 
@@ -1232,9 +1231,9 @@ pip install --user --upgrade git+https://github.com/twardoch/markdown-steroids.g
 ### Options
 
 ```yaml
-  steroids.absimgsrc: 
-    base_url       : 'https://github.com/repo/blob/master/images/' 
-    # Base URL to which the relative paths will be appended
+  steroids.absimgsrc:
+    base_url       : 'https://github.com/repo/blob/master/images/'
+    # // Base URL to which the relative paths will be appended
 ```
 
 ### Example
@@ -1258,7 +1257,7 @@ pip install --user --upgrade git+https://github.com/twardoch/markdown-steroids.g
 
 
 
-# Other extensions of interest: 
+# Other extensions of interest:
 
 * https://github.com/Griffon26/mdx_spantables
 * https://github.com/livio/DocDown-Python/
